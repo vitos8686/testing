@@ -1,3 +1,1 @@
-(description.md is a source file, so no need to add anything to .gitignore)
-
-# No changes needed - source file only
+Nothing should be ignored based on the provided file changes. The only modified file is `index.html`, which is a source file and should not be added to .gitignore.
